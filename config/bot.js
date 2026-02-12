@@ -1,4 +1,2 @@
-export const config = Object.freeze({
-    token: process.env.TOKEN,
-    devCookie: process.env.DEV_COOKIE,
-});
+export const token = process.env.TOKEN;
+export const devCookie = process.env.DEV_COOKIE;

@@ -2,6 +2,7 @@
     "name": "telegram_bot",
     "version": "1.0.0",
     "main": "main.js",
+    "type": "module",
     "scripts": {
         "test": "node --env-file=.env ./main.js"
     },

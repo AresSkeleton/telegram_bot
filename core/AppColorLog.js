@@ -30,12 +30,12 @@ const instructions = {
  * Colorize text in console
  * @module AppColorLog
  */
-module.exports = {
+const AppColorLog = {
     /**
      * Printing red text
      * @access public
      * @example
-     * const AppColorLog = require("../core/AppColorLog");
+     * import AppColorLog from '../core/AppColorLog.js';
      * AppColorLog.catch("test", "test2");
      */
     catch(...args) {
@@ -47,7 +47,7 @@ module.exports = {
      * Printing white text on red background
      * @access public
      * @example
-     * const AppColorLog = require("../core/AppColorLog");
+     * import AppColorLog from '../core/AppColorLog.js';
      * AppColorLog.error("test", "test2");
      */
     error(...args) {
@@ -59,7 +59,7 @@ module.exports = {
      * Printing black text on blue background
      * @access public
      * @example
-     * const AppColorLog = require("../core/AppColorLog");
+     * import AppColorLog from '../core/AppColorLog.js';
      * AppColorLog.info("test", "test2");
      */
     info(...args) {
@@ -71,7 +71,7 @@ module.exports = {
      * Printing black text on green background
      * @access public
      * @example
-     * const AppColorLog = require("../core/AppColorLog");
+     * import AppColorLog from '../core/AppColorLog.js';
      * AppColorLog.success("test", "test2");
      */
     success(...args) {
@@ -83,7 +83,7 @@ module.exports = {
      * Printing black text on yellow background
      * @access public
      * @example
-     * const AppColorLog = require("../core/AppColorLog");
+     * import AppColorLog from '../core/AppColorLog.js';
      * AppColorLog.warning("test", "test2");
      */
     warning(...args) {
@@ -91,3 +91,5 @@ module.exports = {
         console.log(`${instructions.BgYellow}${instructions.FgBlack}${msg}${instructions.Reset}`);
     },
 };
+
+export default AppColorLog;
