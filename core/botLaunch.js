@@ -1,0 +1,27 @@
+import { Telegraf, Markup } from "telegraf";
+import { config } from "./config/bot.js";
+
+const bot = new Telegraf(config.token);
+
+bot.start((ctx) => {
+    ctx.reply(
+        "Wybierz opcję:",
+        Markup.inlineKeyboard([
+            [Markup.button.callback("Kup dostęp 💰", "buy")],
+            [Markup.button.callback("Pomoc ℹ️", "help")],
+        ])
+    );
+});
+
+// reakcja na kliknięcie przycisku
+bot.action("buy", async (ctx) => {
+    await ctx.answerCbQuery(); // usuwa "loading" w Telegramie
+    await ctx.reply("Tu możesz dodać płatność.");
+});
+
+bot.action("help", async (ctx) => {
+    await ctx.answerCbQuery();
+    await ctx.reply("To jest pomoc.");
+});
+
+bot.launch();

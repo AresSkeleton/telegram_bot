@@ -1,0 +1,14 @@
+{
+    "name": "telegram_bot",
+    "version": "1.0.0",
+    "main": "main.js",
+    "scripts": {
+        "test": "node --env-file=.env ./main.js"
+    },
+    "author": "Artem Kobylianskyi",
+    "license": "ISC",
+    "description": "",
+    "dependencies": {
+        "telegraf": "^4.16.3"
+    }
+}
